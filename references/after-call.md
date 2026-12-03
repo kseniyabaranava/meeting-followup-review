@@ -14,6 +14,8 @@ Capture the occurrence ID or stable link, actual date and timezone, project, and
 
 Search for existing Jira or equivalent issues before proposing new ones. If someone already started work or may have created an issue, verify the existing record or ask for its link. Keep explicitly deferred work in the backlog without inventing a deadline. For “I'll look” without a date, propose the next confirmed recurring meeting as a checkpoint and ask whether to record a task. For another meeting, verify attendees, organizer, time and purpose. For release work, resolve version, environment, scope and release process.
 
+Preserve assignments only when accepted or explicitly assigned. Receiving access or saying it is unverified does not assign the recipient a task to test it. If access verification blocks work, ask who will verify it. Carry forward an agreed log entry and its scope without asking again unless the destination, audience, or payload needs clarification.
+
 ## Approval interface
 
 When the host supports questions, show the team draft first and open one form for independent questions. Use Yes / No or action-specific choices. Every question permits a custom answer. In a custom card, selecting Other reveals a text field. For plain text, number the questions and accept replies such as “1 yes, 2 other: ask Alex first”. Wait for the answer if the form closes when the turn ends. An unanswered or preselected choice is unconfirmed.
