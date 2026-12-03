@@ -1,6 +1,8 @@
 name: Pull request checks
 on:
   pull_request:
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -11,3 +13,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/check_publication.py
+
