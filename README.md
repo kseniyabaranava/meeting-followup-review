@@ -14,6 +14,8 @@ I was already writing QA follow-ups, tracking decisions and moving actions into 
 
 ## Quick start
 
+[Install in Codex, Claude Code, Cursor or another agent](docs/install.md). For a clean install, use the versioned ZIP with the bundled synthetic transcript.
+
 1. Copy `SKILL.md` and the complete `references/` folder into a skill directory supported by your agent, under the folder name `followup-and-requirements`. For Codex, a project-local install can use `.agents/skills/followup-and-requirements/`.
 2. Run `$followup-and-requirements` and provide an approved transcript or meeting note.
 3. Pick a mode when setting up the workflow, or ask directly for the result.
