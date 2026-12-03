@@ -46,3 +46,13 @@ This is a separate synthetic example. It adds owners, due conditions, and simula
 - **Jira and Confluence:** Added the retest dependency to DEMO-17, the timeout checks to DEMO-21, and the agreed behavior to REQ-12. Linked the changes in the comments.
 - **Slack:** Scheduled a DM to **Jo** for **June 10, 09:00 CEST**: “Please review the REQ-12 timeout wording before QA starts. Flag any changes in DEMO-21.”
 - **Notion:** Saved the final follow-up, decisions and [change log](https://notion.example.com/meetings/release-sync-2026-06-09) under the meeting entry.
+
+## From raw daily transcript to the meeting log
+
+Try the [synthetic transcript](release-daily-synthetic-transcript.md) with the skill. The meeting was scheduled for 15 minutes and ran for 61. The input includes misstatements, interruptions, an off-topic digression and an unresolved editor for REQ-12.
+
+Before generating the final example, the organizer selected Alex to edit REQ-12 after Jo’s review, kept the release approver and blocker decision open, confirmed a Slack reminder for Jo, and selected two Jira updates and the Notion log entry.
+
+![Codex final QA follow-up with owners, due conditions, Jira and Confluence links, a scheduled Slack reminder and the Notion change log](codex-release-daily-final.webp)
+
+[Read the walkthrough as text](release-daily-walkthrough.md). All records, outcomes, and links in this example are fictional. The team message remains a draft pending approval of its audience.
