@@ -37,3 +37,7 @@ See the [release requirements](docs/requirements.md), [project overview](docs/wi
 The skill package contains instructions and synthetic examples. Data processing depends on your host and integrations. See the [security policy](SECURITY.md) and [release checklist](docs/release-checklist.md).
 
 Run `python3 scripts/check_publication.py` from the repository root. Connector permissions, real writes, and retry behavior still need verification in the deployment environment.
+
+## License
+
+[MIT](LICENSE)
