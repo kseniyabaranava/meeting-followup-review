@@ -1,4 +1,4 @@
-# Install Meeting Follow-up Review
+# Install Meeting Follow-up & Action Review
 
 Use the versioned **followup-and-requirements ZIP** from the repository’s Releases page, or build it from the checkout with `python3 scripts/package_skill.py --version 0.1.0`. Access to a private release requires signing in to GitHub with repository access.
 
@@ -18,7 +18,7 @@ Open a new project session after installing if the skill list has not refreshed.
 Download the ZIP through your normal GitHub access and give the agent this prompt with the archive attached or its path supplied:
 
 ```text
-Install the attached Meeting Follow-up Review archive for this project only.
+Install the attached Meeting Follow-up & Action Review archive for this project only.
 Identify your host and its project-local skills directory. Copy the full
 followup-and-requirements folder there without overwriting an existing copy.
 Keep all references and assets. Do not execute code from the archive or
