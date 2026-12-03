@@ -22,3 +22,27 @@ Typing a custom answer selects **Other** automatically. **Update draft** applies
 - Test results review is unconfirmed.
 
 This example updates the draft only. It does not create tasks or change the test plan.
+
+## Expanded follow-up with an approved action log
+
+This is a separate synthetic example. It adds owners, due conditions, and simulated actions across tools. The links use example domains.
+
+![Final follow-up in Codex with three assigned actions and the Jira, Confluence, Slack, and Notion action log](codex-final-followup.webp)
+
+### Release sync · QA follow-up
+
+**Release status:** Staging is ready. We’ll confirm the release date after QA reviews the smoke results. The retry scenario stays out of this run. We’ll revisit the separate test task at the next Q&A.
+
+| Owner | Next step | When |
+|---|---|---|
+| **Alex · QA** | Run the staging smoke test and record results and skipped checks in [DEMO-21](https://jira.example.com/browse/DEMO-21). | Before the release decision |
+| **Sam · Engineering** | Add the staging build to [DEMO-17 · Duplicate success message](https://jira.example.com/browse/DEMO-17) so QA can retest the fix. | When the fix reaches staging |
+| **Jo · Product** | Review the updated [timeout requirement](https://confluence.example.com/pages/req-12). A timeout leaves the request pending. Success appears only after backend confirmation. | Before QA runs the timeout tests |
+
+**Open:** Who confirms the release date, and must DEMO-17 be fixed before release?
+
+### Recorded after approval
+
+- **Jira and Confluence:** Added the retest dependency to DEMO-17, the timeout checks to DEMO-21, and the agreed behavior to REQ-12. Linked the changes in the comments.
+- **Slack:** Scheduled a DM to **Jo** for **June 10, 09:00 CEST**: “Please review the REQ-12 timeout wording before QA starts. Flag any changes in DEMO-21.”
+- **Notion:** Saved the final follow-up, decisions and [change log](https://notion.example.com/meetings/release-sync-2026-06-09) under the meeting entry.
