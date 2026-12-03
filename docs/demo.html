@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Follow-up Review demo</title>
+<style>
+:root{color-scheme:light dark;--ink:#17202e;--muted:#526272;--surface:#fff;--line:#d6e0e9;--brand:#004d61;--canvas:#eff4f7}
+@media(prefers-color-scheme:dark){:root{--ink:#e7edf4;--muted:#acb9c9;--surface:#1b2634;--line:#38495c;--brand:#85d5e8;--canvas:#111a24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:950px;margin:auto;padding:36px 24px}
+h1,h2,p{margin:0 0 12px}h1{font-size:clamp(26px,4vw,36px);line-height:1.15}h2{font-size:20px}
+header{margin-bottom:20px}
+.kicker{color:var(--brand);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+section{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+label,button{display:block}label{margin-top:12px}
+select,input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:7px}
+select,input{width:100%;margin-top:4px}button{margin-top:14px;font-weight:650}
+button.primary{color:var(--surface);background:var(--brand)}
+button:disabled{opacity:.55}[hidden]{display:none!important}
+small,.muted{color:var(--muted)}
+ul{padding-left:20px;margin-top:8px}
+li{margin:5px 0}
+#log{margin-top:16px}
+#log li{overflow-wrap:anywhere}
+@media(max-width:670px){main{padding:24px 14px}.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header>
+<p class="kicker">Meeting Follow-up Review</p>
+<h1>From QA sync to a verified action log</h1>
+<p class="muted">Synthetic meeting · Offline simulation</p>
+</header>
+<div class="grid">
+<section aria-labelledby="review-title">
+<h2 id="review-title">Organizer review</h2>
+<p>Rivermint QA sprint check-in · June 9, 2026</p>
+<p>The sampled reports have no blockers. Some content differs. The workspace invitation arrived and sign-in is pending.</p>
+<form>
+<label>Update existing regression issue DEMO-17?
+<select name="regression"><option value="yes">Yes</option><option value="no">No</option><option value="other">Other</option></select></label>
+<label data-custom="regression" hidden>Your regression instruction<input name="regressionText" maxlength="160" disabled></label>
+<label>How should we handle the lookup API comparison?
+<select name="api"><option value="limited">Compare counts and required fields</option><option value="wait">Wait for scope confirmation</option><option value="other">Other</option></select></label>
+<label data-custom="api" hidden>Your scope or action<input name="apiText" maxlength="160" disabled></label>
+<label>Who should verify sign-in?
+<select name="access"><option value="alex">Alex at the June 16 check-in</option><option value="open">Leave open</option><option value="other">Other</option></select></label>
+<label data-custom="access" hidden>Your owner and checkpoint<input name="accessText" maxlength="160" disabled></label>
+<button class="primary" type="submit">Build final follow-up</button>
+</form>
+</section>
+<section aria-labelledby="package-title">
+<h2 id="package-title">Final follow-up</h2>
+<p id="summary" class="muted">Review the choices to see the team copy and proposed actions.</p>
+<ul id="copy" aria-live="polite"></ul>
+<div id="package" hidden>
+<h2>Approval package</h2>
+<ul id="proposed"></ul>
+<button id="approve" type="button" class="primary">Run simulated actions</button>
+</div>
+</section>
+</div>
+<section id="log" aria-labelledby="log-title" hidden>
+<h2 id="log-title">Private meeting log</h2>
+<p>Occurrence <code>demo-meet-42</code> · Notion-style preview</p>
+<p id="status" role="status"></p>
+<ul id="records"></ul>
+<button id="retry" type="button" hidden>Retry missing comment</button>
+<button id="replay" type="button">Replay the same transcript</button>
+</section>
+</main>
+<script>
+const form = document.querySelector('form');
+const packagePanel = document.querySelector('#package');
+const log = document.querySelector('#log');
+const approve = document.querySelector('#approve');
+const retry = document.querySelector('#retry');
+const summary = document.querySelector('#summary');
+const keys = ['regression', 'api', 'access'];
+const state = { actions: null, issue: null, comment: false };
+const list = (selector, items) => {
+  document.querySelector(selector).replaceChildren(...items.map((text) => {
+    const row = document.createElement('li');
+    row.textContent = text;
+    return row;
+  }));
+};
+form.addEventListener('change', () => {
+  for (const key of keys) {
+    const custom = form.elements[key].value === 'other';
+    document.querySelector('[data-custom="' + key + '"]').hidden = !custom;
+    form.elements[key + 'Text'].disabled = !custom;
+    form.elements[key + 'Text'].required = custom;
+  }
+});
+form.addEventListener('input', () => {
+  if (state.actions) return;
+  packagePanel.hidden = true;
+  summary.textContent = 'Review the choices to see the team copy and proposed actions.';
+  list('#copy', []);
+});
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const values = Object.fromEntries(new FormData(form));
+  const copy = ['Alex will share the report comparison. No blockers were found in the tested sample.'];
+  const proposed = ['Update the private meeting entry demo-meet-42.'];
+  if (values.regression === 'yes') proposed.unshift('Add the sample outcome and meeting context to DEMO-17.');
+  if (values.api === 'limited') {
+    copy.push('Sam will compare counts and required fields using identical requests by June 16. Optional fields are out of scope.');
+    proposed.unshift('Create the comparison task for Sam, due June 16, and add meeting context.');
+  }
+  if (values.api === 'wait') copy.push('Confirm API comparison scope before starting.');
+  if (values.access === 'alex') {
+    copy.push('Alex will verify workspace sign-in at the June 16 check-in.');
+    proposed.push('Record the June 16 sign-in checkpoint in the meeting log.');
+  } else copy.push('Workspace sign-in remains unverified.');
+  for (const key of keys) {
+    if (values[key] === 'other') proposed.push('Needs confirmation before execution: ' + values[key + 'Text']);
+  }
+  summary.textContent = 'Rivermint QA sprint check-in · June 9, 2026';
+  list('#copy', copy);
+  list('#proposed', proposed);
+  packagePanel.hidden = false;
+  approve.onclick = () => {
+    state.actions = values;
+    if (values.api === 'limited') state.issue = 'DEMO-18';
+    showLog(state.issue ? 'Partial success. The issue exists, but its comment failed.' : 'Approved actions recorded.');
+    for (const control of form.elements) control.disabled = true;
+    approve.disabled = true;
+  };
+});
+function showLog(message) {
+  const values = state.actions;
+  const rows = [];
+  if (values.regression === 'yes') rows.push('DEMO-17 updated with the sample outcome.');
+  if (state.issue) rows.push(state.issue + ' created once. Meeting comment: ' + (state.comment ? 'verified' : 'retry pending') + '.');
+  if (values.access === 'alex') rows.push('Sign-in checkpoint recorded for Alex on June 16.');
+  for (const key of keys) {
+    if (values[key] === 'other') rows.push('Pending confirmation: ' + values[key + 'Text']);
+  }
+  if (!rows.length) rows.push('Meeting recorded. No tracker modifications approved.');
+  log.hidden = false;
+  retry.hidden = !state.issue || state.comment;
+  list('#records', rows);
+  document.querySelector('#status').textContent = message;
+}
+retry.addEventListener('click', () => {
+  state.comment = true;
+  showLog('Missing comment verified. The existing issue was reused.');
+});
+document.querySelector('#replay').addEventListener('click', () => {
+  showLog('Existing meeting entry reused. No duplicate issue or comment.');
+});
+</script>
+</html>
