@@ -1,10 +1,12 @@
-# Issues and pull request drafts
+# Project backlog and review history
 
-See [release requirements and import order](requirements.md). Import issues and add them to the Project first. Use the PR drafts only once the real issue IDs are available.
+See [release requirements and verification](requirements.md) and the [live GitHub Project](https://github.com/users/kseniyabaranava/projects/3). The original PR drafts are retained below as retrospective planning notes.
 
-Issues MF-01–MF-07, MF-09 and MF-10 document local implementation retrospectively. MF-08 is future work. No GitHub IDs have been assigned.
+Issues MF-01–MF-07, MF-09 and MF-10 document local implementation retrospectively. MF-08 is the remaining verification task. Each record links to its GitHub issue.
 
 ## MF-01 — Build the first follow-up
+
+GitHub: [Issue #1](https://github.com/kseniyabaranava/meeting-followup-review/issues/1) · [Related PR #11](https://github.com/kseniyabaranava/meeting-followup-review/pull/11).
 
 Requirement IDs: R-01.
 
@@ -25,6 +27,8 @@ Local implementation commit: `f91bcfe`.
 
 ## MF-02 — Add organizer approval and custom answers
 
+GitHub: [Issue #3](https://github.com/kseniyabaranava/meeting-followup-review/issues/3) · [Related PR #12](https://github.com/kseniyabaranava/meeting-followup-review/pull/12).
+
 Requirement IDs: R-03.
 
 Local implementation commit: `86ecc6f`.
@@ -43,6 +47,8 @@ Local implementation commit: `86ecc6f`.
 **Verification:** Rehearse predefined and custom answers, including a changed assignee.
 
 ## MF-03 — Map destinations and access
+
+GitHub: [Issue #4](https://github.com/kseniyabaranava/meeting-followup-review/issues/4) · [Related PR #13](https://github.com/kseniyabaranava/meeting-followup-review/pull/13).
 
 Requirement IDs: R-04.
 
@@ -63,6 +69,8 @@ Local implementation commit: `6981e16`.
 
 ## MF-04 — Trace requirements and recover partial writes
 
+GitHub: [Issue #5](https://github.com/kseniyabaranava/meeting-followup-review/issues/5) · [Related PR #14](https://github.com/kseniyabaranava/meeting-followup-review/pull/14).
+
 Requirement IDs: R-05, R-06.
 
 Local implementation commit: `1a4475a`.
@@ -81,6 +89,8 @@ Local implementation commit: `1a4475a`.
 **Verification:** Rehearse duplicate input, ambiguous timeout and competing page edits.
 
 ## MF-05 — Document the archive pilot and synthetic rehearsal
+
+GitHub: [Issue #6](https://github.com/kseniyabaranava/meeting-followup-review/issues/6) · [Related PR #15](https://github.com/kseniyabaranava/meeting-followup-review/pull/15).
 
 Requirement IDs: R-06, R-07.
 
@@ -101,6 +111,8 @@ Local implementation commit: `f29f3a8`.
 
 ## MF-06 — Add security policy and PR validation
 
+GitHub: [Issue #8](https://github.com/kseniyabaranava/meeting-followup-review/issues/8) · [Related PR #19](https://github.com/kseniyabaranava/meeting-followup-review/pull/19).
+
 Requirement IDs: R-08.
 
 Local implementation commit: `d0d1719`.
@@ -120,6 +132,8 @@ Local implementation commit: `d0d1719`.
 
 ## MF-07 — Prepare GitHub Project, issues and PR mapping
 
+GitHub: [Issue #9](https://github.com/kseniyabaranava/meeting-followup-review/issues/9) · [Related PR #17](https://github.com/kseniyabaranava/meeting-followup-review/pull/17).
+
 Requirement IDs: R-08.
 
 - Type: Task · Stage: Publication · Priority: P0 · Depends on: MF-01–MF-06
@@ -136,6 +150,8 @@ Requirement IDs: R-08.
 **Verification:** Review dependency order and cross-reference every issue to its PR.
 
 ## MF-10 — Let users choose the follow-up workflow
+
+GitHub: [Issue #2](https://github.com/kseniyabaranava/meeting-followup-review/issues/2) · [Related PR #18](https://github.com/kseniyabaranava/meeting-followup-review/pull/18).
 
 Requirement IDs: R-02.
 
@@ -154,6 +170,8 @@ Requirement IDs: R-02.
 
 ## MF-08 — Verify the published release and sandbox recovery
 
+GitHub: [Issue #10](https://github.com/kseniyabaranava/meeting-followup-review/issues/10) · [Related PR #19](https://github.com/kseniyabaranava/meeting-followup-review/pull/19).
+
 Requirement IDs: R-09.
 
 - Type: Task · Stage: Publication · Priority: P0 · Depends on: MF-06, MF-07
@@ -171,6 +189,8 @@ Requirement IDs: R-09.
 
 
 ## MF-09 — Demonstrate organizer review and recovery offline
+
+GitHub: [Issue #7](https://github.com/kseniyabaranava/meeting-followup-review/issues/7) · [Related PR #16](https://github.com/kseniyabaranava/meeting-followup-review/pull/16).
 
 Requirement IDs: R-03, R-06, R-07.
 

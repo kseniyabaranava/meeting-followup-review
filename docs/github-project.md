@@ -1,16 +1,15 @@
-# GitHub Project setup
+# GitHub Project
 
-Proposed display name: **Meeting Follow-up Review**. Proposed repository slug: **meeting-followup-review**. The slug describes the workflow. The display name works across meeting providers and hosts.
+[Meeting Follow-up & Action Review](https://github.com/users/kseniyabaranava/projects/3) is the private delivery board for this repository. The repository slug is `meeting-followup-review`. The skill command is `$followup-and-requirements`.
 
-Suggested repository description: Turn meeting transcripts into reviewable follow-ups, approve actions, and track changes to tasks, requirements, and a private meeting log.
+Turn meeting notes into a follow-up. Review decisions, confirm owners and deadlines, and approve changes to tasks and requirements before they’re applied.
 
-Link the GitHub Project to the repository. Create views **Delivery path** (group by Stage) and **Status** (board grouped by Status). Create fields Stage, Priority and Verification. Use issue types where available or equivalent labels. An actual bug is filed only when observed.
-
-| Field | Values |
+| Field | Current use |
 |---|---|
-| Stage | Foundation, Review, Integration, Traceability, Pilot, Publication |
-| Status | Draft, In review, Ready, Done |
-| Priority | P0 release gate, P1 core, P2 improvement |
-| Verification | Reviewed locally, Sandbox pending, CI pending, Live pending |
+| Status | Done for the nine merged implementation tasks. In progress for the remaining host and sandbox verification. |
+| Priority | Urgent for P0 release gates. High for P1 workflow work. |
+| Type | Task for all ten recorded work items. |
+| Linked pull requests | GitHub's native links show core implementation PRs. Issue bodies also link follow-on PRs. |
+| Stage and verification | Recorded in issue bodies and the requirements matrix. |
 
-The [backlog](project-backlog.md) uses stable local IDs. On import create real issues first and add them to the Project. Link dependencies and add issue numbers to the PR descriptions. Use closing keywords only when a PR fulfills the linked issue. For retrospective implementation, state that it was captured after local development. Use the local commit references as evidence and do not invent review history. A future validation task remains open until its acceptance checks pass.
+Use the [backlog](project-backlog.md) for retrospective work items and the [requirements matrix](requirements.md#release-traceability-and-verification) for acceptance evidence. [Issue #10](https://github.com/kseniyabaranava/meeting-followup-review/issues/10) remains open until the host and sandbox checks pass.
