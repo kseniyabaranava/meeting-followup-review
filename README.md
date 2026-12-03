@@ -24,7 +24,7 @@ I was already writing QA follow-ups, tracking decisions and moving actions into 
 | Follow-up with review | Answer organizer questions using buttons or numbered text, with room for a custom answer. |
 | Follow-up with integrations | Connect approved tools, find existing work, and review the exact package before any write. Choose buttons or text for organizer review. |
 
-Try the [worked example](references/examples.md) with no account connections. For a live pilot, use the [project setup](references/project-map.md) and [integration guide](references/integrations.md).
+Start with [the guided transcript-to-follow-up demo](docs/release-daily-walkthrough.md#run-it-in-codex). It includes a ready-to-copy prompt, sample organizer answers, and screenshots. Try it without account connections. For a live pilot, use the [project setup](references/project-map.md) and [integration guide](references/integrations.md).
 
 ## Project history
 
