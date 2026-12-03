@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Use GitHub's private vulnerability reporting once enabled for this repository. Keep reports limited to reproducible synthetic inputs. Avoid posting real transcripts, credentials, or internal project references in public issues.
+Use [GitHub private vulnerability reporting](https://github.com/kseniyabaranava/meeting-followup-review/security/advisories/new) to contact the maintainer. Keep reports limited to reproducible synthetic inputs. Avoid posting real transcripts, credentials, or internal project references in public issues.
 
 ## Data flow
 
