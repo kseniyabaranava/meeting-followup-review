@@ -10,7 +10,7 @@ I was already writing QA follow-ups, tracking decisions and moving actions into 
 
 ![Codex review card showing Other selected after typing a custom answer](docs/codex-followup-review.png)
 
-[See the answers and final follow-up from this example](docs/codex-review-example.md). The screenshot shows the embedded card in Codex. The linked offline demo is a separate simulation.
+[See the full demo](docs/release-daily-walkthrough.md) · [See the answers and final follow-up from this card](docs/codex-review-example.md). The screenshot shows the embedded card in Codex. The linked offline demo is a separate simulation.
 
 ## Quick start
 
