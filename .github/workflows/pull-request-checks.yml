@@ -13,4 +13,9 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/check_publication.py
-
+      - name: Build and verify the portable package
+        run: |
+          python3 scripts/package_skill.py --version 0.1.0 --output-dir "$RUNNER_TEMP/skill-package"
+          cd "$RUNNER_TEMP/skill-package"
+          sha256sum -c followup-and-requirements-v0.1.0.zip.sha256
+          python3 -m zipfile -t followup-and-requirements-v0.1.0.zip
