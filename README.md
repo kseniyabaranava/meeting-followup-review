@@ -8,7 +8,9 @@ I was already writing QA follow-ups, tracking decisions and moving actions into 
 
 [Open the offline demo after downloading](docs/demo.html) · [Read the complete rehearsal](references/examples.md)
 
-![Organizer review and simulated private meeting log](docs/demo.png)
+![Codex review card showing Other selected after typing a custom answer](docs/codex-followup-review.png)
+
+[See the answers and final follow-up from this example](docs/codex-review-example.md). The screenshot shows the embedded card in Codex. The linked offline demo is a separate simulation.
 
 ## Quick start
 
