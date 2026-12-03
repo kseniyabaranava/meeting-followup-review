@@ -4,9 +4,13 @@ This sequence uses fictional records and example links. The team message and exe
 
 ## 1. Input · A scheduled 15-minute daily
 
-Open the [raw-style transcript](release-daily-synthetic-transcript.md). Capture the meeting metadata and the exchange at 00:01:13–00:02:38. It shows the correction from “on staging” to “merged”, and Wednesday changing from a proposed release date to a calendar hold.
+Open the [raw-style transcript](release-daily-synthetic-transcript.md) and ask the skill to draft a follow-up. At 00:01:13–00:02:38, the team corrects “on staging” to “merged” and keeps Wednesday as a calendar hold.
 
 ## 2. Organizer review · What needs a decision?
+
+The first image shows the actual Codex card using a shorter fictional release sync. It demonstrates how typing in **Your answer** selects **Other**. The prompts below are for the 61-minute daily.
+
+![Codex review card with a custom organizer answer](codex-followup-review.png)
 
 **Release sync · June 9, 2026**  
 **Planned:** 15 min · **Actual:** 61 min
@@ -25,6 +29,10 @@ Every question has a free-text field. Typing an answer selects **Other** automat
 **Example answers:** Alex updates REQ-12. Keep the release owner and blocker decision open. Schedule Jo’s reminder.
 
 ## 3. Final follow-up · Team copy
+
+This Codex screenshot shows the final output for the 61-minute daily, including the simulated results after approval. The copyable team message and execution log are below.
+
+![Final follow-up and execution log for the 61-minute release daily](codex-release-daily-final.webp)
 
 **Release sync · June 9**
 
