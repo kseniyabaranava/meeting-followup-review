@@ -6,10 +6,10 @@ Turn meeting notes into a follow-up. Review decisions, confirm owners and deadli
 
 | Field | Current use |
 |---|---|
-| Status | Done for the nine merged implementation tasks. In progress for the remaining host and sandbox verification. |
+| Status | Done for ten implemented work items. Not planned for the deferred host and sandbox verification. |
 | Priority | Urgent for P0 release gates. High for P1 workflow work. |
-| Type | Task for all ten recorded work items. |
+| Type | Task for all eleven recorded work items. |
 | Linked pull requests | GitHub's native links show core implementation PRs. Issue bodies also link follow-on PRs. |
 | Stage and verification | Recorded in issue bodies and the requirements matrix. |
 
-Use the [backlog](project-backlog.md) for retrospective work items and the [requirements matrix](requirements.md#release-traceability-and-verification) for acceptance evidence. [Issue #10](https://github.com/kseniyabaranava/meeting-followup-review/issues/10) remains open until the host and sandbox checks pass.
+Use the [backlog](project-backlog.md) for retrospective work items and the [requirements matrix](requirements.md#release-traceability-and-verification) for acceptance evidence. [Issue #10](https://github.com/kseniyabaranava/meeting-followup-review/issues/10) was closed as Not planned. Its unchecked criteria remain unverified. See the [Acceptance Record](https://github.com/kseniyabaranava/meeting-followup-review/wiki/Acceptance-Record).
