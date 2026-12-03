@@ -12,7 +12,7 @@ The first release is an installable skill. The offline demo simulates execution.
 | R-06 | P1 | Record meeting decisions and verified execution in one private occurrence entry. | Log shows completed, partial and pending actions. Replay does not duplicate work. Retry resumes the missing step. | #5, #6, #7 |
 | R-07 | P1 | Provide a synthetic walkthrough and disclose the limits of the demo. | The walkthrough shows inputs, review, final copy and log. It runs offline and uses fictional work items. | #6, #7 |
 | R-08 | P0 | Prepare a public-safe, installable release and a reviewable project backlog. | Clean skill discovery passes. Archive, code, Git history and screenshot are inspected. Tasks have traceable requirements, priorities and acceptance criteria. | #8, #9 |
-| R-09 | P0 | Verify published CI and sandbox behavior before claiming live integration readiness. | Action run and sandbox results are linked. The sandbox covers partial failure, replay and read-only fallbacks. | #10 |
+| R-09 | P0 | Verify clean installation and connected recovery in a test workspace. | Record host, version, environment, evidence and limits. Verify draft-only install, approved-object writes, partial-failure recovery, replay without duplicates and a read-only draft fallback. | #10 |
 
 ## Release traceability and verification
 
