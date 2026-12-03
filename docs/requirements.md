@@ -12,11 +12,11 @@ The first release is an installable skill. The offline demo simulates execution.
 | R-06 | P1 | Record meeting decisions and verified execution in one private occurrence entry. | Log shows completed, partial and pending actions. Replay does not duplicate work. Retry resumes the missing step. | #5, #6, #7 |
 | R-07 | P1 | Provide a synthetic walkthrough and disclose the limits of the demo. | The walkthrough shows inputs, review, final copy and log. It runs offline and uses fictional work items. | #6, #7 |
 | R-08 | P0 | Prepare a public-safe, installable release and a reviewable project backlog. | Clean skill discovery passes. Archive, code, Git history and screenshot are inspected. Tasks have traceable requirements, priorities and acceptance criteria. | #8, #9 |
-| R-09 | P0 | Verify clean installation and connected recovery in a test workspace. | Record host, version, environment, evidence and limits. Verify draft-only install, approved-object writes, partial-failure recovery, replay without duplicates and a read-only draft fallback. | #10 |
+| R-09 | P1 | Verify clean installation and connected recovery in a test workspace. | Record host, version, environment, evidence and limits. Verify draft-only install, approved-object writes, partial-failure recovery, replay without duplicates and a read-only draft fallback. | #10 |
 
 ## Release traceability and verification
 
-The first eight requirements cover the shipped instruction package, demo and repository setup. R-09 stays open for host and live sandbox verification.
+The first eight requirements cover the shipped instruction package, demo and repository setup. The v0.1.0 release covers the Codex draft and organizer review workflow and the offline rehearsal. R-09 tracks additional host and live sandbox verification after release.
 
 | Requirement | Issues | Implementation and follow-on PRs | Verified evidence |
 |---|---|---|---|
