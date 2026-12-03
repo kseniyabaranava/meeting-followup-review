@@ -1,6 +1,6 @@
-# Meeting Follow-up Review
+# Meeting Follow-up & Action Review
 
-Turn meeting transcripts into concise follow-ups, confirm decisions with the organizer, and track approved changes to tasks, requirements, and a private meeting log.
+Turn meeting notes into a follow-up. Review decisions, confirm owners and deadlines, and approve changes to tasks and requirements before they’re applied.
 
 ## Why I built it
 
@@ -30,7 +30,7 @@ Start with [the guided transcript-to-follow-up demo](docs/release-daily-walkthro
 
 ## Project history
 
-See the [release requirements](docs/requirements.md), [project overview](docs/wiki.md), [issue and pull request drafts](docs/project-backlog.md), and [GitHub Project setup](docs/github-project.md). Work items distinguish retrospective implementation, local verification, and post-publication checks.
+See the [release requirements](docs/requirements.md), [project overview](docs/wiki.md), [project backlog and review history](docs/project-backlog.md), and [GitHub Project setup](docs/github-project.md). Work items distinguish retrospective implementation, local verification, and post-publication checks.
 
 ## Privacy and verification
 
