@@ -6,7 +6,7 @@ Turn meeting notes into a follow-up. Review decisions, confirm owners and deadli
 
 I was already writing QA follow-ups, tracking decisions and moving actions into project boards. The hardest part was often at the end of the call: checking whether a ticket already existed, whether someone had accepted the work, or whether a release date was still conditional. I wanted a quick way to confirm those details and see what actually changed afterward.
 
-[Open the offline demo after downloading](docs/demo.html) · [Read the complete rehearsal](references/examples.md)
+[Download the skill ZIP](https://github.com/kseniyabaranava/meeting-followup-review/releases/latest) · [Download the repository source ZIP](https://github.com/kseniyabaranava/meeting-followup-review/releases/latest) for the interactive demo. Unzip the source and open `docs/demo.html` in your browser. [Read the complete rehearsal](references/examples.md).
 
 ![Codex review card showing Other selected after typing a custom answer](docs/codex-followup-review.png)
 

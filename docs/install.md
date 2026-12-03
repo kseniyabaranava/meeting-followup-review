@@ -1,6 +1,6 @@
 # Install Meeting Follow-up & Action Review
 
-Use the versioned **followup-and-requirements ZIP** from the repository’s Releases page, or build it from the checkout with `python3 scripts/package_skill.py --version 0.1.0`. Access to a private release requires signing in to GitHub with repository access.
+Use the versioned **followup-and-requirements ZIP** from the repository’s Releases page, or build it from the checkout with `python3 scripts/package_skill.py --version 0.1.1`. The release also includes a source ZIP. To run the standalone interactive demo, extract that source ZIP and open `docs/demo.html` in a browser.
 
 Unzip it and copy the whole `followup-and-requirements` folder into your target project's skill directory. Keep `SKILL.md`, `references/`, and `assets/` together. The archive has no third-party runtime dependencies. The example transcript is in `assets/release-daily-synthetic-transcript.md`.
 

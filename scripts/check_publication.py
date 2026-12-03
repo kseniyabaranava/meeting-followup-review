@@ -27,7 +27,7 @@ def main():
         if path.name.startswith(".env") or path.suffix in BLOCKED_SUFFIXES:
             failures.append(f"Unexpected file: {path}")
             continue
-        if path.suffix not in {".md", ".yml", ".yaml", ".json", ".html"}:
+        if path.suffix not in {".md", ".yml", ".yaml", ".json", ".html", ".py", ".js", ".mjs", ".cjs", ".ts", ".sh", ".toml"}:
             continue
         content = source.read_text(encoding="utf-8")
         if SECRET.search(content):

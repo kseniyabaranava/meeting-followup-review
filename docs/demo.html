@@ -39,13 +39,13 @@ li{margin:5px 0}
 <p>The sampled reports have no blockers. Some content differs. The workspace invitation arrived and sign-in is pending.</p>
 <form>
 <label>Update existing regression issue DEMO-17?
-<select name="regression"><option value="yes">Yes</option><option value="no">No</option><option value="other">Other</option></select></label>
+<select name="regression" required><option value="" selected disabled>Choose an answer</option><option value="yes">Yes</option><option value="no">No</option><option value="other">Other</option></select></label>
 <label data-custom="regression" hidden>Your regression instruction<input name="regressionText" maxlength="160" disabled></label>
 <label>How should we handle the lookup API comparison?
-<select name="api"><option value="limited">Compare counts and required fields</option><option value="wait">Wait for scope confirmation</option><option value="other">Other</option></select></label>
+<select name="api" required><option value="" selected disabled>Choose an answer</option><option value="limited">Compare counts and required fields</option><option value="wait">Wait for scope confirmation</option><option value="other">Other</option></select></label>
 <label data-custom="api" hidden>Your scope or action<input name="apiText" maxlength="160" disabled></label>
 <label>Who should verify sign-in?
-<select name="access"><option value="alex">Alex at the June 16 check-in</option><option value="open">Leave open</option><option value="other">Other</option></select></label>
+<select name="access" required><option value="" selected disabled>Choose an answer</option><option value="alex">Alex at the June 16 check-in</option><option value="open">Leave open</option><option value="other">Other</option></select></label>
 <label data-custom="access" hidden>Your owner and checkpoint<input name="accessText" maxlength="160" disabled></label>
 <button class="primary" type="submit">Build final follow-up</button>
 </form>
@@ -103,6 +103,12 @@ form.addEventListener('input', () => {
 form.addEventListener('submit', (event) => {
   event.preventDefault();
   const values = Object.fromEntries(new FormData(form));
+  for (const key of keys) {
+    if (values[key] === 'other' && !values[key + 'Text'].trim()) {
+      form.elements[key + 'Text'].focus();
+      return;
+    }
+  }
   const copy = ['Alex will share the report comparison. No blockers were found in the tested sample.'];
   const proposed = ['Update the private meeting entry demo-meet-42.'];
   if (values.regression === 'yes') proposed.unshift('Add the sample outcome and meeting context to DEMO-17.');
